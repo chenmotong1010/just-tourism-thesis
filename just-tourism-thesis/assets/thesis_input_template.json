@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "college": "人文社科学院",
+    "major": "旅游管理",
+    "student_name": "【学生姓名】",
+    "student_id": "【学号】",
+    "class_id": "【班级学号】",
+    "advisor": "【指导教师】",
+    "advisor_title": "【职称】",
+    "date_cn": "二〇二六年六月",
+    "date_numeric": "2026 年 6 月",
+    "title_cn": "基于网络文本的【研究对象】游客动机与体验研究",
+    "title_en": "research on tourist motivation and experience of 【object】 based on online textual data",
+    "confidential": false
+  },
+  "abstract_cn": "【中文摘要：不少于300汉字。写明研究背景、研究对象、数据来源、研究方法、主要发现、理论意义与实践价值。不要出现参考文献编号、公式或图表。】",
+  "keywords_cn": ["旅游体验", "游客动机", "网络文本", "推拉理论", "旅游管理"],
+  "abstract_en": "【english abstract corresponding to the chinese abstract.】",
+  "keywords_en": ["tourism experience", "tourist motivation", "online texts", "push-pull theory", "tourism management"],
+  "chapters": [
+    {
+      "title": "绪论",
+      "sections": [
+        {"title": "研究背景与意义", "subsections": [
+          {"title": "研究背景", "paragraphs": ["【写作提示：从文旅融合、旅游消费升级、研究对象的发展现状切入，提出研究问题。】"]},
+          {"title": "研究意义", "paragraphs": ["【写作提示：分别写理论意义和现实意义。】"]}
+        ]},
+        {"title": "国内外研究综述", "subsections": [
+          {"title": "国外研究综述", "paragraphs": ["【写作提示：按主题概括国外研究，不要逐篇堆砌。】"]},
+          {"title": "国内研究综述", "paragraphs": ["【写作提示：概括国内研究进展、方法和不足。】"]},
+          {"title": "研究述评", "paragraphs": ["【写作提示：指出现有研究不足，引出本文切入点。】"]}
+        ]},
+        {"title": "选题目的与研究内容", "subsections": [
+          {"title": "选题目的", "paragraphs": ["【写作提示：说明本文要解决的核心问题。】"]},
+          {"title": "研究内容", "paragraphs": ["【写作提示：概括各章节研究任务。】"]}
+        ]},
+        {"title": "研究方法和技术路线", "subsections": [
+          {"title": "网络文本分析法", "paragraphs": ["【写作提示：说明数据来源、分词、词频、共现、情感或主题分析方法。】"]},
+          {"title": "文献研究法", "paragraphs": ["【写作提示：说明文献来源和用途。】"]},
+          {"title": "技术路线", "paragraphs": [{"figure_title": "技术路线", "note": "此处替换为技术路线图"}]}
+        ]}
+      ]
+    },
+    {
+      "title": "理论基础",
+      "sections": [
+        {"title": "推拉理论", "paragraphs": ["【写作提示：解释推力、拉力如何对应游客动机与目的地吸引因素。】"]},
+        {"title": "旅游体验", "paragraphs": ["【写作提示：说明旅游体验维度如何用于分析评论文本。】"]}
+      ]
+    },
+    {
+      "title": "研究设计",
+      "sections": [
+        {"title": "研究对象选取与概况", "subsections": [
+          {"title": "研究对象选取", "paragraphs": ["【写作提示：说明为什么选择该景区/博物馆/文旅空间。】"]},
+          {"title": "研究对象概况", "paragraphs": ["【写作提示：用公开资料介绍位置、资源、客源、发展现状。】"]}
+        ]},
+        {"title": "研究过程介绍", "subsections": [
+          {"title": "数据采集", "paragraphs": ["【写作提示：写明平台、时间范围、关键词、原始条数、有效条数。】"]},
+          {"title": "数据预处理", "paragraphs": ["【写作提示：写明去重、删除无效评论、分词、停用词、同义词合并。】"]},
+          {"title": "主题类目的构建", "paragraphs": ["【写作提示：说明编码类目和理论依据。】"]}
+        ]},
+        {"title": "分析方法说明", "paragraphs": ["【写作提示：说明高频词、语义网络、情感分析或主题分析的具体工具。】"]}
+      ]
+    },
+    {
+      "title": "网络文本数据分析",
+      "sections": [
+        {"title": "动机与体验的整合分析", "subsections": [
+          {"title": "高频词特征分析", "paragraphs": ["【待用户提供真实文本分析结果后填充。】"]},
+          {"title": "主题类目构建与动机分布分析", "paragraphs": ["【待用户提供真实主题编码结果后填充。】"]},
+          {"title": "语义网络图分析", "paragraphs": ["【待用户提供真实共现网络或图后填充。】"]}
+        ]},
+        {"title": "小结", "paragraphs": ["【概括本章发现，承接下一章建议。】"]}
+      ]
+    },
+    {
+      "title": "对策与建议",
+      "sections": [
+        {"title": "增强文化体验深度", "paragraphs": ["【建议必须对应数据分析发现。】"]},
+        {"title": "强化旅游配套设施", "paragraphs": ["【建议必须对应服务痛点。】"]},
+        {"title": "搭建动态管理体系", "paragraphs": ["【建议必须对应在线口碑或游客反馈。】"]}
+      ]
+    },
+    {
+      "title": "结论与展望",
+      "sections": [
+        {"title": "主要结论", "paragraphs": ["【分条概括研究发现。】"]},
+        {"title": "研究不足与展望", "paragraphs": ["【写明样本、方法、数据时间等限制，并提出未来研究方向。】"]}
+      ]
+    }
+  ],
+  "references": [
+    "[1] 【作者】.【题名】[J].【刊名】,2025,【卷】(【期】):【页码】.",
+    "[2] 【author】.【title】[J].【journal】,2024,【volume】(【issue】):【pages】."
+  ],
+  "acknowledgement": "在毕业论文完成之际，谨向指导教师【指导教师】老师致以诚挚感谢。老师在选题确定、论文框架、资料收集、写作修改和格式规范等方面给予了耐心指导。感谢学院各位老师在本科阶段的培养，感谢同学、朋友和家人在资料查找、问卷发放或论文写作过程中给予的帮助。最后，衷心感谢江苏科技大学为我的学习和成长提供了良好平台。",
+  "appendices": [
+    {"title": "研究数据或调查问卷", "paragraphs": ["【附录内容：问卷、访谈提纲、编码表、补充图表等。】"]}
+  ],
+  "task_book": {
+    "research_direction": "旅游管理（旅游消费者行为与旅游体验方向）",
+    "research_object": "【研究对象】",
+    "requirements": ["围绕研究对象的游客动机、体验感知与管理优化展开研究。", "运用文献研究法和网络文本分析法，形成符合专业规范的实证分析。", "研究结论应服务于景区产品设计、服务优化和文旅融合实践。"],
+    "deliverables": ["毕业论文（设计）", "专业文献翻译", "读书笔记及指导记录", "开题报告概述表", "中期检查表", "电子文档"],
+    "schedule": ["第1-2周：查阅资料，完成外文翻译和开题报告。", "第3-6周：搭建论文框架，完成数据采集和初稿。", "第7-8周：提交中期检查材料。", "第9-12周：修改论文，完善数据分析和参考文献。", "第13-15周：完成定稿审核。", "第16周：参加答辩。", "第17-19周：整理归档电子材料。"],
+    "main_references": ["[1] 【作者】.【题名】[J].【刊名】,2025,【卷】(【期】):【页码】."]
+  }
+}

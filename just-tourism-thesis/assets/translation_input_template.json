@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "college": "人文社科学院",
+    "major": "旅游管理",
+    "student_name": "【姓名】",
+    "student_id": "【学号】",
+    "advisor": "【指导教师】",
+    "date_numeric": "2026 年 5 月"
+  },
+  "paper_title_cn": "【译文中文题目】",
+  "authors": "【authors in original language】",
+  "affiliation": "【作者单位】",
+  "abstract": "【摘要译文】",
+  "keywords": "关键词：【关键词1】；【关键词2】；【关键词3】",
+  "body": ["【正文译文段落1】", "【正文译文段落2】"],
+  "references": ["【参考文献】"],
+  "original_text_placeholder": "【原文置于译文后一起装订；此处可粘贴原文或另附原文 PDF。】"
+}
